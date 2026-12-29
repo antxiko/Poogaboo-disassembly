@@ -1,0 +1,160 @@
+0x0103  # la entrada del juego
+0x05F7  # empieza_una_parte, por la forma
+0x0EAC  # estatua_llora, por la forma
+0x16C4  # divide_24, por la forma
+0x171A  # resto, por la forma
+0x171B  # divide, por la forma
+0x172F  # multiplica, por la forma
+0x1748  # azar, por la forma
+0x19FD  # limpia_fichas, por la forma
+0x209F  # ventana_a_lo_ancho, por la forma
+0x2104  # ventana_a_lo_alto, por la forma
+0x21B7  # busca_dibujo, por la forma
+0x21E7  # pinta_un_dibujo, por la forma
+0x220A  # recorta_el_dibujo, por la forma
+0x2221  # donde_se_pinta, por la forma
+0x2238  # pinta_por_piezas, por la forma
+0x224B  # pinta_partes_1, por la forma
+0x22BC  # recorta_a_la_ventana, por la forma
+0x2369  # donde_mira_la_ventana, por la forma
+0x2397  # dir_en_la_ventana, por la forma
+0x23C1  # salta_lo_recortado, por la forma
+0x24C6  # pinta_a2, por la forma
+0x24CC  # pinta_c2, por la forma
+0x25C5  # pinta_el_campo, por la forma
+0x25E7  # pinta_una_linea, por la forma
+0x25FB  # linea_siguiente_del_campo, por la forma
+0x2688  # prepara_la_pintura, por la forma
+0x27DD  # caracter_15, por la forma
+0x2881  # caracter_31, por la forma
+0x8652  # lee_teclas, por la forma
+0x8659  # mira_las_teclas, por la forma
+0x86A3  # bit_de_la_tecla, por la forma
+0x86BB  # lee_el_teclado, por la forma
+0x86FE  # palanca_del_1, por la forma
+0x8714  # palanca_de_los_menus, por la forma
+0x8718  # lee_palanca, por la forma
+0x8735  # suma_direccion, por la forma
+0x8751  # llama_bios, por la forma
+0x8763  # a_vram, por la forma
+0x8776  # suelto_letra_a_vram, por la forma
+0x8777  # a_la_vram, por la forma
+0x8783  # copia_vram_byte, por la forma
+0x87C1  # copia_a_vram, por la forma
+0x87E3  # interrupcion, por la forma
+0x87E4  # interrupcion, por la forma
+0x8815  # pon_screen_2, por la forma
+0x8850  # dir_vram, por la forma
+0x886E  # linea_de_abajo, por la forma
+0x88A5  # borra_de_a, por la forma
+0x892E  # pinta_nube, por la forma
+0x8932  # pinta_nube_1, por la forma
+0xC034  # graba_los_datos, por la forma
+0xC073  # llama_a_ix, por la forma
+0xC075  # pon_la_ram, por la forma
+0xC088  # pon_la_bios, por la forma
+0xC09B  # pon_ranura, por la forma
+0xC0A8  # pon_ranura_doble, por la forma
+0xC0BB  # calslt_larga, por la forma
+0xC0D2  # mascaras_de_ranura, por la forma
+0xC13B  # pon_la_subranura, por la forma
+0x1096  # tipo 0
+0x0E0E  # tipo 1
+0x0F7D  # tipo 2
+0x0F22  # tipo 3
+0x0ED9  # tipo 4
+0x0D48  # tipo 5
+0x1AF3  # de las fichas de los menus
+0x1B7D  # de las fichas de los menus
+0x1BD4  # de las fichas de los menus
+0x1B8C  # de las fichas de los menus
+0x1B6D  # de las fichas de los menus
+0x125C  # tabla
+0x1261  # tabla
+0x0F6F  # tabla
+0x8626  # tabla
+0x8322  # tabla
+0x24B1  # tabla
+0x24C6  # tabla
+0x24DC  # tabla
+0x24F7  # tabla
+0x2513  # tabla
+0x252E  # tabla
+0x254A  # tabla
+0x2567  # tabla
+0x2738  # tabla
+0x2743  # tabla
+0x274E  # tabla
+0x2759  # tabla
+0x2764  # tabla
+0x276F  # tabla
+0x277A  # tabla
+0x2785  # tabla
+0x2790  # tabla
+0x279B  # tabla
+0x27A6  # tabla
+0x27B1  # tabla
+0x27BC  # tabla
+0x27C7  # tabla
+0x27D2  # tabla
+0x27DD  # tabla
+0x27EB  # tabla
+0x27F5  # tabla
+0x27FF  # tabla
+0x2809  # tabla
+0x2813  # tabla
+0x281D  # tabla
+0x2827  # tabla
+0x2831  # tabla
+0x283B  # tabla
+0x2845  # tabla
+0x284F  # tabla
+0x2859  # tabla
+0x2863  # tabla
+0x286D  # tabla
+0x2877  # tabla
+0x2881  # tabla
+0x8451  # orden de la partitura
+0x84D5  # orden de la partitura
+0x8454  # orden de la partitura
+0x84DB  # orden de la partitura
+0x8457  # orden de la partitura
+0x84E9  # orden de la partitura
+0x845A  # orden de la partitura
+0x84F7  # orden de la partitura
+0x845D  # orden de la partitura
+0x8504  # orden de la partitura
+0x8460  # orden de la partitura
+0x850B  # orden de la partitura
+0x8463  # orden de la partitura
+0x851E  # orden de la partitura
+0x8466  # orden de la partitura
+0x8533  # orden de la partitura
+0x8469  # orden de la partitura
+0x854D  # orden de la partitura
+0x846C  # orden de la partitura
+0x856E  # orden de la partitura
+0x846F  # orden de la partitura
+0x84B0  # orden de la partitura
+0x0FA0  # nadie la llama
+0x1075  # nadie la llama
+0x1416  # nadie la llama
+0x1741  # nadie la llama
+0x1953  # nadie la llama
+0x1E98  # nadie la llama
+0x1BB0  # nadie la llama
+0x2022  # nadie la llama
+0x23FB  # nadie la llama
+0x2471  # nadie la llama
+0x8808  # nadie la llama
+0x88D7  # nadie la llama
+0x8929  # nadie la llama
+0xC04C  # nadie la llama
+0x85CD  # nadie la llama
+0x1711  # nadie la llama
+0xC000  # restos: arranque de otro programa
+0x0100  # al grabador de la cinta
+0x0AA4  # nadie la llama
+0xC061  # restos del grabador
+0x8472  # nadie llega
+0xC068  # restos del grabador

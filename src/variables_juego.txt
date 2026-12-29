@@ -1,0 +1,149 @@
+0a06 la orden de color del texto de cada puesto
+0a08 el numero del puesto que se escribe
+0a83 la casilla del nombre
+0a8f la casilla de la clave
+0a9b las cuatro letras que se ponen
+0aa0 las cuatro letras buenas
+186f lo que suma la letra de la linea
+188b lo que se suma a la clave, segun la pagina
+188d la pagina, 0 o 1
+188e la linea de la clave
+1890 la columna de la clave
+19f3 que se hace con las teclas: 1 grabar, 2 reproducir
+19f4 por donde van las teclas grabadas
+19f6 hasta donde llegan
+19f8 cuantas vueltas quedan de esta tecla
+19f9 las teclas de estas vueltas
+1cc1 si el dibujo lleva el color de la ventana
+1cc6 el ancho del marco, por arriba
+1ccc el ancho del marco, por en medio
+1cd2 el ancho del marco, por abajo
+1e95 el color del rectangulo
+1ef3 las cifras que se suman
+1ef5 las dos primeras cifras que se suman
+1ef7 las dos ultimas cifras que se suman
+1f99 donde empieza el juego de letras
+1f9b lo que ocupa cada letra
+1f9d el ancho de la letra
+1f9e el alto de la letra
+1f9f el dibujo del cursor
+1fa0 el dibujo que se prepara: su ancho
+1fa1 el dibujo que se prepara: su alto
+1fa4 los puntos de la letra que se prepara
+1fe4 el color de la letra que se prepara
+202d marcas de la ventana
+202e lo que sobra a la izquierda
+202f lo que sobra a la derecha
+2030 lo que sobra arriba
+2031 lo que sobra abajo
+2032 X de la ventana
+2034 Y de la ventana
+2036 la ficha a la que sigue la ventana
+2038 lo que ocupa una fila del mapa
+203a el alto del hoyo, en filas
+203c lo minimo de X de la ventana
+203e lo minimo de Y de la ventana
+2040 el ancho del hoyo, en puntos
+2042 el alto del hoyo, en puntos
+2044 lo maximo de X de la ventana
+2046 lo maximo de Y de la ventana
+2048 donde esta el mapa del hoyo
+204a donde estan las losetas
+204c donde estan los dibujos de los caracteres
+2052 marcas de como se pinta
+2054 X de la ventana en la pantalla
+2056 Y de la ventana en la pantalla
+2058 el ancho de la ventana
+205a el alto de la ventana
+205c el control que hay que pintar
+205e por donde sigue el programa en la proxima vuelta
+2585 las rutinas que copian una linea de loseta
+2600 el bucle de lineas, cambiado
+288e un byte del codigo de pintar
+288f donde empieza cada fila del cuadro
+2a5b los caracteres de una fila del cuadro
+2a5d si el dibujo empieza a media columna
+2a5e el color del hoyo
+2a5f los colores del cuadro
+2a60 el segundo de los colores del cuadro
+4473 el hoyo que se juega
+5b6f el numero del jugador, en su texto
+5823 cuantas pulgas quedan
+5833 cuantas moscas se han cogido
+587b el numero del hoyo, en cifras
+587e los puntos, en cifras
+5880 los miles de los puntos
+5885 los minutos, en cifras
+5886 el segundo numero de los minutos
+5888 las decenas de los segundos
+5b90 la pagina, en el texto de la clave
+5ba2 la linea, en el texto de la clave
+5bb4 la columna, en el texto de la clave
+59ad la marca del teclado
+59b7 la marca de la palanca
+59c3 la marca de un jugador
+59cf la marca de dos jugadores
+85db que canales suenan
+8623 si se juega: 0 si, 1 se acaba, 2 hoyo acabado, 3 pulga perdida
+8624 los segundos que pasan
+8650 las teclas que valen ahora
+86e3 las filas del teclado que se leen
+86ec el teclado leido
+887a lo que sobra de media columna
+887d donde van los colores de lo que se pinta
+8e32 si las letras del titulo ya estan en su sitio
+8e33 si la clave ya se ha acertado
+8e34 si es la demostracion
+8e35 el hoyo, de 0 a 8
+8e36 si se escribe el nombre
+8e37 si queda otro jugador
+8e38 los datos del jugador que espera
+8e4e la ficha de la pulga
+8e50 la ficha del pterodactilo
+8e52 las teclas con que se coge fuerza
+8e53 la fuerza del salto
+8e54 la velocidad en X del rumbo
+8e56 la velocidad en Y del rumbo
+8e58 X desde donde salto la pulga, o de la entrada
+8e5a Y desde donde salto la pulga, o de la entrada
+8e5c contra que caracteres ha chocado
+8e5d la semilla del azar
+8e5f las vueltas desde que se puso a cero
+8e61 las teclas de la vuelta anterior
+8e62 las teclas recien pulsadas
+8e63 el hueco de delante de las fichas
+8e75 las fichas
+90b5 el final de las fichas
+90b6 lo que falta para repetir la tecla
+90b7 el ancho del dibujo, en puntos
+90b9 el alto del dibujo, en puntos
+90bb X del dibujo en la ventana
+90bd Y del dibujo en la ventana
+90bf el ancho que se ve del dibujo
+90c1 el alto que se ve del dibujo
+90c3 X de lo que se pinta
+90c5 Y de lo que se pinta
+90c7 lo que se corta por la izquierda
+90c9 lo que se corta por arriba
+90d1 el ancho del dibujo, en columnas
+90d2 si hay que pintar los colores
+90d4 si el dibujo va del reves
+90d5 como se pinta el dibujo
+90d6 la pila, mientras se pinta
+90d8 X de la esquina de la ventana
+90da Y de la esquina de la ventana
+90dc X de la ventana, para contar caracteres
+90dd si toca el caracter de la derecha
+90de si toca el caracter de abajo
+90e0 los caracteres que se ven
+9230 el canal A
+9252 el canal B
+9274 el canal C
+9296 cuenta de interrupciones
+92a5 una marca que nadie lee
+92a6 las teclas pulsadas
+92a7 si se juega con palanca
+92a8 el final de las variables
+9500 el cuadro que se prepara
+c1ae la ranura de la RAM
+fcc1 la ranura de la BIOS

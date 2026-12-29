@@ -1,0 +1,610 @@
+L 0x0100 al_grabador Por aqui empezaba el que grabo la cinta
+L 0x0103 entrada Sin interrupciones ni marcas, y al arranque
+L 0x0300 arranca La pila, la pantalla y la vuelta principal
+L 0x034F arranque_vacio No hace nada
+L 0x0350 teclas_de_los_menus Los cursores, sin palanca
+L 0x035B teclas_del_juego Las elegidas, o la palanca
+L 0x0372 empieza_la_musica La del menu, con sus tres voces
+L 0x0380 portada Las letras de POOGABOO y los nombres
+L 0x040F portada_espera Nueve segundos, y pasa al menu
+L 0x0417 menu_principal Jugar, teclado o palanca, uno o dos, y las teclas
+L 0x045C redefine_las_teclas Las siete, una a una
+L 0x0496 elige_teclado La marca, delante de teclado
+L 0x049F elige_palanca La marca, delante de la palanca
+L 0x04A6 marca_el_mando La otra se queda sin marca
+L 0x04B5 elige_uno La marca, delante de un jugador
+L 0x04BE elige_dos La marca, delante de dos jugadores
+L 0x04C5 marca_los_jugadores La otra se queda sin marca
+L 0x04D4 pinta_el_menu El cuadro y sus opciones
+L 0x04F0 empieza_la_demostracion Con las pulsaciones grabadas
+L 0x0500 pide_la_clave Si no se ha acertado ya
+L 0x0560 clave_acertada No se vuelve a pedir
+L 0x0565 mira_si_son_dos Lo dice la marca del menu
+L 0x0575 partida_nueva Cuatro pulgas, cero puntos y el hoyo 1
+L 0x05B2 prepara_el_hoyo Sus datos y su cartel
+L 0x05B7 el_mismo_hoyo Tras perder una pulga
+L 0x05BD cartel_de_preparado Tres segundos, o disparo
+L 0x05F7 empieza_a_jugar Las fichas, la ventana y el marcador
+L 0x0633 mueve_la_ventana_a_mano Con RETURN y una direccion se mira alrededor
+L 0x065E pausa Hasta que se vuelve a pulsar
+L 0x067E ventana_con_la_pulga La ventana la sigue cuando se acerca a un borde
+L 0x070F ventana_a_la_derecha Ocho puntos
+L 0x0714 ventana_a_la_izquierda Ocho puntos
+L 0x0717 corre_la_ventana_de_lado DE puntos, sin pasarse
+L 0x0725 ventana_arriba Ocho puntos
+L 0x072A ventana_abajo Ocho puntos
+L 0x072D corre_la_ventana_a_lo_alto DE puntos, sin pasarse
+L 0x073B suma_sin_pasarse HL mas DE, entre cero y BC
+L 0x074A pulga_perdida Espera a que acabe, y al otro jugador si lo hay
+L 0x076E hoyo_acabado El siguiente, y la bonificacion
+L 0x0777 pon_el_hoyo Su color, su numero y el cartel de la bonificacion
+L 0x0798 cartel_de_bonificacion Las moscas por el tiempo que queda
+L 0x07C3 suma_una_tanda Las moscas cogidas, por cada segundo
+L 0x07F3 fin_del_juego El cartel, y la clasificacion
+L 0x0839 a_la_clasificacion La ensenia, con el nombre si se entra en ella
+L 0x0848 en_la_clasificacion Escribe el nombre, o espera
+L 0x0863 sigue_el_otro Si son dos, juega el que queda
+L 0x087F cambia_de_jugador Se cambian los datos de uno por los del otro
+L 0x06C7 marcador_del_hoyo El tiempo, las moscas y el numero
+L 0x06F7 guarda_donde_sale La entrada del hoyo
+L 0x0892 guarda_al_jugador Sus datos, al sitio del otro
+L 0x08D6 cambia_los_jugadores Los del que juega por los del otro
+L 0x0912 cambia_uno Un byte
+L 0x0914 cambia_varios B bytes de DE por los de HL
+L 0x091F datos_del_hoyo El mapa, el alto y los topes de la ventana
+L 0x0959 ventana_en_la_pulga En medio, sin pasarse
+L 0x0992 pon_la_pulga La ficha 0, del tipo 0
+L 0x09A7 pon_al_pterodactilo En la esquina mas lejana, y dormido
+L 0x09C0 pon_las_moscas Dieciseis, cuatro en cada esquina
+L 0x09D8 pinta_la_clasificacion El cuadro y los ocho puestos
+L 0x0A0B entra_en_la_clasificacion Acarreo si los puntos dan para un puesto
+L 0x0A26 hazle_sitio Baja los de debajo y copia los puntos
+L 0x0A39 baja_los_puestos Los de A en adelante, uno
+L 0x0A52 pide_el_nombre El puesto A, en blanco, y a escribir
+L 0x0AA9 mira_si_abandona La tecla BS
+L 0x0AA4 suelto_mira_la_pausa La tecla CTRL; nadie la llama
+L 0x0AAE pinta_en_la_pantalla Desde ahora, sin pasar por el cuadro
+L 0x0AB6 pinta_en_el_cuadro Desde ahora, y luego a la pantalla
+L 0x0AC0 ventana_de_la_portada 256 por 96 puntos
+L 0x0ACE ventana_del_juego 208 por 176 puntos
+L 0x0ADC suma_puntos DE puntos; cada mil, otra pulga
+L 0x0B00 sigue_en_la_proxima Deja apuntado por donde seguir, y se va
+L 0x0B05 mira_la_clave Z si las cuatro letras son las buenas
+L 0x0B12 inventa_la_clave Pagina, linea y columna al azar, y su respuesta
+L 0x0D48 letra_de_la_portada Cada una persigue a la de delante
+L 0x0D6A letra_en_su_sitio La primera se para
+L 0x0D7B letra_detras Hacia donde esta la de delante
+L 0x0DED corre_mas Suma dos a la velocidad, hasta 9
+L 0x0DF2 corre_menos Resta dos, hasta -9
+L 0x0DF7 ya_casi_esta Si va despacio, se para
+L 0x0E00 roza Pierde uno de velocidad
+L 0x0E0E mosca Vuela al azar; si la pulga la toca, puntos
+L 0x0E5E mosca_de_menos Con doce cogidas ya no sale otra
+L 0x0E63 mosca_vuela Cambia de rumbo cada poco
+L 0x0E7E mosca_cambia De giro
+L 0x0EAC mosca_aletea Los dos dibujos, uno tras otro
+L 0x0EB5 avanza_si_puede Z si no choca
+L 0x0ED9 arania Va hacia la pulga, cuatro puntos cada vez
+L 0x0F22 disparo Avanza; si da al pterodactilo, lo manda a otra esquina
+L 0x0F66 disparo_choca Se deshace
+L 0x0F6F disparo_se_deshace Tres dibujos, y desaparece
+L 0x0F7D pterodactilo Un rato, hacia donde haya sitio
+L 0x0FA0 pterodactilo_la_persigue Derecho a la pulga, mientras no haya nada en medio
+L 0x0FD3 pterodactilo_caza Si esta cerca, se la lleva
+L 0x0FEF pterodactilo_vuela Avanza, mirando a un lado o al otro
+L 0x1009 pterodactilo_la_coge La pulga desaparece
+L 0x103B pterodactilo_se_la_come Al acabar, una pulga menos
+L 0x1050 pulga_donde_salto Vuelve a su ultimo salto, con el pterodactilo en otra esquina
+L 0x1075 rumbo_a_la_pulga A, de 0 a 31
+L 0x1096 pulga_quieta Mira si se cae, y las teclas
+L 0x10A9 pulga_cae Si no hay suelo
+L 0x10C3 pulga_rebota En una pendiente resbala
+L 0x10FC pulga_mira_las_teclas Con una direccion empieza a coger fuerza
+L 0x1140 pulga_coge_fuerza Mientras se aprieta, hasta 16
+L 0x1155 pinta_la_fuerza La barra de abajo
+L 0x1162 pulga_salta Hacia arriba lo que ha cogido, y de lado la mitad
+L 0x11B0 pulga_en_el_aire Sube y cae; si sale por arriba, hoyo acabado
+L 0x11DA pulga_choca Con el suelo, se posa
+L 0x120D pulga_dispara En el aire, con el boton
+L 0x125C pulga_oculta Se la ha llevado el pterodactilo
+L 0x1261 pulga_en_la_telarania Patalea; una pulga menos, y otra vez a la entrada
+L 0x1280 pulga_se_queda_quieta Sin velocidad
+L 0x129A pesa Un punto mas de caida, hasta 16
+L 0x12B8 mira_la_telarania Si la toca, sale la arania
+L 0x12E7 saca_a_la_arania De la zona de la pulga
+L 0x132D a_otra_esquina La contraria a la de IY
+L 0x133E pon_en_la_esquina La A: X e Y de la cabecera del hoyo
+L 0x135E velocidad_del_rumbo De A, de 0 a 31
+L 0x136E avanza_con_rumbo Mueve la ficha hacia A
+L 0x1394 rumbo_a_velocidad En X y en Y, de 16 bits
+L 0x13A9 fila_de_rumbos HL, la pareja del rumbo A
+L 0x13B4 rumbo_de_una_diferencia De ocho en ocho treintaidosavos
+L 0x13F4 centro_de_la_figura DE, X; HL, Y
+L 0x1422 distancia_a_iy La mayor y la mitad de la menor
+L 0x143E mueve_con_choque Lo que pueda; en +01, por donde ha chocado
+L 0x1483 guarda_el_sitio DE, X; HL, Y
+L 0x1490 lee_el_sitio DE, X; HL, Y
+L 0x149D sitio_mas_velocidad Con C de lado y B a lo alto
+L 0x14B5 cuenta_atras Acarreo mientras queda
+L 0x14C4 cuenta_atras_al_azar Acarreo mientras queda
+L 0x14D7 mira_alrededor Las cuatro esquinas de la ficha
+L 0x1524 mira_a_esa_distancia El punto a C de lado y B a lo alto
+L 0x1534 mira_si_sale_por_arriba Acarreo si Y es menor que 16
+L 0x153D mira_el_mapa Acarreo si ese punto esta libre
+L 0x156F loseta_del_mapa A, el caracter de X = DE, Y = HL
+L 0x158D fila_del_mapa HL, la casilla
+L 0x15AA elige_giro Hacia donde hay mas sitio
+L 0x15DA mide_el_hueco Ocho pasos en esa direccion
+L 0x1702 distancia_aproximada HL mas la mitad de lo menor
+L 0x1710 cambia_el_signo De HL
+L 0x16C3 salta_a_hl jp (hl)
+L 0x16C4 divide_24 HL y A entre C
+L 0x16E5 con_signo_en_bc C, a 16 bits
+L 0x16EC signo_de_a 1, 0 o -1
+L 0x16F8 un_paso_menos Acerca A a cero
+L 0x170A compara Acarreo si HL es menor que BC
+L 0x171A resto C, el resto de dividir DE entre A
+L 0x171B divide DE entre A; el resto, en C
+L 0x172F multiplica HL = A x DE
+L 0x1741 multiplica_y_suma HL = A x DE, mas el HL de antes
+L 0x1748 azar Un numero al azar en A
+L 0x1769 llena BC bytes con A desde HL, y uno mas
+L 0x1771 en_dos_cifras A, en B y C
+L 0x177E en_cuatro_cifras DE, en B, C, D y E
+L 0x1789 suma_cifras Las C cifras de HL a las de DE
+L 0x17A5 espera BC vueltas
+L 0x17AB compara_cifras B bytes
+L 0x17B3 calcula_la_clave Pagina, linea y columna, y sus cuatro letras
+L 0x1854 letra_de_la_clave Una de las 26 de la tabla
+L 0x1869 por_32 HL
+L 0x186A por_16 HL
+L 0x186B por_8 HL
+L 0x186C por_4 HL
+L 0x1892 vuelta_principal Prepara el sonido, y a dar vueltas
+L 0x189A una_vuelta Teclas, lo que toque, y pintar
+L 0x18CA pinta_el_juego Mueve las fichas y saca el cuadro
+L 0x18D0 pinta_los_marcadores Los que hayan cambiado
+L 0x18D8 mueve_las_fichas Cada una, con su rutina
+L 0x1904 pasa_la_animacion La postura siguiente de su lista
+L 0x1945 espera_a_soltar Hasta que no hay nada pulsado
+L 0x1953 suelto_graba Empieza a grabar las teclas; nadie la llama
+L 0x1957 reproduce Las teclas grabadas en HL
+L 0x196D acaba_la_grabacion Y con ella, la partida
+L 0x1978 lee_o_reproduce Las teclas de verdad o las grabadas
+L 0x198C reproduce_una Cuantas vueltas, y que teclas
+L 0x19B6 graba_una Cuantas vueltas, y que teclas
+L 0x19FA vacia_las_fichas Todas
+L 0x19FD vacia_desde_hl Las fichas desde HL
+L 0x1A19 crea_una_ficha Del tipo A, en X = HL, Y = DE
+L 0x1A51 busca_ficha_libre IX; Z si la hay
+L 0x1A69 rutina_del_tipo DE, la del tipo L
+L 0x1A77 pinta_un_control HL, y los que cuelgan de el
+L 0x1AC5 que_se_pinten Marca HL y los que cuelgan de el
+L 0x1AF3 control_fila Una fila de dibujos: pulgas, moscas o fuerza
+L 0x1B5E pinta_o_borra_uno L, si hay que pintarlo
+L 0x1B7D control_dibujo Un dibujo fijo
+L 0x1B8C control_texto Un texto en su ventana
+L 0x1BB0 control_opciones Las del menu, con la elegida de otro color
+L 0x1BF9 mueve_por_el_menu Acarreo si se pulsa disparo
+L 0x1C35 pinta_ventana El fondo y el marco
+L 0x1C72 borra_ventana O la llena con su dibujo
+L 0x1CD6 escribe El texto HL en la ventana IY
+L 0x1D11 letra_u_orden A
+L 0x1D3C columna_siguiente Y si no cabe, a otra linea
+L 0x1D4C linea_siguiente Al principio de la de debajo
+L 0x1D65 letra_a_dibujo Su numero en el juego de letras
+L 0x1D6D pinta_letra La A, en el cursor
+L 0x1D88 empieza_a_escribir Prepara la casilla del nombre o de la clave
+L 0x1D8F pinta_la_casilla Lo escrito, y el cursor
+L 0x1DD5 escribe_en_la_casilla Con las direcciones; acarreo al acabar
+L 0x1E4D letra_del_cursor HL, su sitio; A, la letra
+L 0x1E5B reloj_a_cero Los segundos que cuentan las esperas
+L 0x1E64 teclas_con_repeticion A, las recien pulsadas o las que se repiten
+L 0x1E88 borra_la_pantalla Todo, con el color A
+L 0x1E98 suelto_pon_cuantos Una cuenta sin repintarlo todo; nadie la llama
+L 0x1E9C pon_cuantos A, en la fila IY
+L 0x1EA0 cambia_cuantos A, en la fila IY, sin repintarla toda
+L 0x1EAC uno_mas En la fila IY
+L 0x1EB7 uno_menos En la fila IY; Z si no queda ninguno
+L 0x1EC2 cifras_a_cero Las seis de la ficha IY
+L 0x1ED4 suma_a_las_cifras DE, a las seis de IY
+L 0x1EF9 pon_el_tiempo DE, minutos y segundos
+L 0x1F0D diez_segundos_mas Por cada mosca
+L 0x1F38 prepara_la_letra Copia su dibujo detras del color
+L 0x1F4E pon_su_color El de la ventana
+L 0x1F5D dibujo_de_la_letra HL
+L 0x1F6A elige_las_letras Las pequenias o las griegas
+L 0x1FE5 rectangulo_liso En caracteres
+L 0x1FE9 borra_rectangulo D por E, en X = C, Y = B
+L 0x2004 llena_rectangulo En la pantalla
+L 0x2014 pinta_dibujo El HL, en X = C, Y = B
+L 0x2022 suelto_parpadeo Cambia un byte del codigo de pintar; nadie la llama
+L 0x2061 saca_una_imagen La ventana, las fichas y a la pantalla
+L 0x207F mira_la_ventana A quien sigue, y el decorado
+L 0x209F ventana_a_lo_ancho Con sus dos topes
+L 0x2104 ventana_a_lo_alto Con sus dos topes
+L 0x216B pinta_el_decorado Las losetas que se ven
+L 0x2174 pinta_las_fichas Una a una
+L 0x2198 pinta_una_ficha Su postura, por piezas o entera
+L 0x21B7 busca_dibujo HL, el del tipo L y la postura C
+L 0x21DC ancho_y_alto B y C, los del dibujo
+L 0x21E1 borra_lo_de_antes Dos marcas a cero
+L 0x21E7 pinta_un_dibujo Si cae dentro de la ventana
+L 0x220A recorta_el_dibujo Lo que cae dentro
+L 0x2221 donde_se_pinta DE, su sitio en el cuadro; acarreo si no se ve
+L 0x2238 pinta_por_piezas Una figura hecha de varias; aqui no hay ninguna
+L 0x224B pinta_las_piezas Una a una
+L 0x22A9 sitio_de_la_ficha Lo copia para pintarla
+L 0x22BC recorta_a_la_ventana Por los cuatro lados
+L 0x22D3 recorta_de_lado Izquierda y derecha
+L 0x231E recorta_a_lo_alto Arriba y abajo
+L 0x2369 donde_mira_la_ventana La X y la Y de su esquina
+L 0x237A cuadro_vacio Sin decorado: a cero
+L 0x2397 dir_en_la_ventana DE, la direccion en el cuadro
+L 0x23A1 dir_en_el_cuadro DE, sin mirar la ventana
+L 0x23C1 salta_lo_recortado HL, lo que hay que saltarse del dibujo
+L 0x23FA colores_anulados No hace nada: detras esta lo que pintaba los colores
+L 0x23FB suelto_colores_2 Los colores de una ficha; nadie llega aqui
+L 0x2471 pinta_en_el_cuadro_2 Elige la rutina segun el lado y los puntos
+L 0x2497 una_linea_del_dibujo Salta a la rutina que toque
+L 0x24A0 linea_siguiente_del_dibujo Baja una en el cuadro
+L 0x24B1 pinta_a1 Del derecho, desde media columna: una mitad
+L 0x24C6 pinta_a2 La otra media
+L 0x24DC pinta_b1 Con otra rutina del mismo dibujo
+L 0x24F7 pinta_c1 Del derecho, desde el principio
+L 0x2513 pinta_d1 Con tapado, desde el principio
+L 0x252E pinta_e1 Del reves, desde el principio
+L 0x254A pinta_f1 Del reves, desde la mitad
+L 0x2567 pinta_g1 Del reves, el ultimo caso
+L 0x25C5 pinta_las_losetas A golpe de pila
+L 0x25E7 pinta_una_linea Una linea de losetas
+L 0x25FB linea_siguiente_de_losetas La de debajo
+L 0x2688 prepara_la_pintura Los saltos y los desplazamientos de esta imagen
+L 0x2733 lee_un_puntero HL, lo que hay en HL
+L 0x29EF cuadro_a_la_pantalla Lo que cabe en la ventana, a la VRAM
+L 0x2C9B losetas_a_la_vista Los dibujos de los caracteres que se ven
+L 0x2D0F donde_empieza_el_mapa La casilla de la esquina
+L 0x2D36 entre_32 HL, en E
+L 0x82AD pon_musica HL, DE y BC, las tres partituras
+L 0x82D6 pon_efecto HL, en el primer canal libre
+L 0x82F8 calla Los tres canales
+L 0x8322 toca Los tres canales, en cada interrupcion
+L 0x8363 lleva_canal La nota acaba, o sigue
+L 0x8385 lee_la_partitura Hasta la nota siguiente
+L 0x839B manda_al_chip Tono y volumen, si han cambiado
+L 0x83C7 mueve_volumen Por su curva
+L 0x83FF mueve_tono Por su curva
+L 0x8443 lee_partitura Nota si es menor que 0x80; si no, una orden
+L 0x844F salta_a_la_orden El salto lo cambia el propio programa
+L 0x8477 orden_nota Tono y duracion
+L 0x8472 suelto_8472 Tres instrucciones a las que no se llega
+L 0x84B0 orden_silencio Solo duracion
+L 0x84D5 orden_fin Se acaba, y calla el canal
+L 0x84DB orden_volumen El de las notas
+L 0x84E9 orden_ruido Enciende el ruido
+L 0x84F7 orden_sin_ruido Lo apaga
+L 0x8504 orden_tono_del_ruido Lo agudo que es
+L 0x850B orden_empieza_bucle Cuantas veces
+L 0x851E orden_repite Vuelve al empezar el bucle
+L 0x8533 orden_curva_del_tono Y cada cuanto se mueve
+L 0x854D orden_curva_del_volumen Y cada cuanto se mueve
+L 0x8567 lee_curva E, D y A
+L 0x856E orden_salta La partitura sigue en otro sitio
+L 0x8574 calla_canal Tono y volumen, a cero
+L 0x858C prepara_canal La partitura HL en la ficha IX
+L 0x85B2 bit_del_canal El de su ruido
+L 0x85BB tono_al_chip DE
+L 0x85C8 volumen_al_chip C
+L 0x85CD ruido_al_chip C, en el registro 6
+L 0x85D2 mezcla_al_chip A, que canales suenan
+L 0x85DC un_segundo_menos De minutos y segundos en cifras
+L 0x85EA cada_medio_segundo El reloj de las esperas y el del juego
+L 0x8601 baja_el_tiempo Acarreo si ya estaba a cero
+L 0x8626 interrupcion_del_juego 50 veces por segundo: el reloj y la musica
+L 0x863D lee_los_mandos Teclas, y palanca si se ha elegido
+L 0x8652 lee_teclas A, las de la lista HL
+L 0x8659 mira_las_teclas Lo mismo, con el teclado ya leido
+L 0x8675 que_tecla El numero de la que se pulsa; Z si ninguna
+L 0x8696 mira_una_tecla La A
+L 0x869B mira_una_leida La A, sin volver a leer
+L 0x86A3 bit_de_la_tecla HL, su fila; A, su bit
+L 0x86BB lee_el_teclado Las nueve filas, a la memoria
+L 0x86FE palanca_del_1 En lugar de sus teclas
+L 0x8714 palanca_de_los_menus La del 1
+L 0x8718 lee_palanca La direccion y el boton de la palanca A
+L 0x8735 suma_direccion Los bits de una direccion de la palanca
+L 0x8749 registro_del_chip A el registro, C el valor
+L 0x8751 llama_bios La rutina IX de la BIOS
+L 0x8763 a_vram A en la direccion HL de la VRAM
+L 0x8776 a_la_vram_sin_nadie BC bytes de HL a DE, sin interrupciones
+L 0x8777 a_la_vram BC bytes de HL a la direccion DE
+L 0x8783 copia_vram_byte Copia un byte
+L 0x878E color_del_borde A
+L 0x879B sin_nada No hace nada
+L 0x87C1 pon_las_interrupciones El gancho de la BIOS, y la de 0x0038
+L 0x87E3 interrupcion Guarda todo y llama a la rutina 0x0038 de la BIOS
+L 0x8808 quita_las_interrupciones El gancho como estaba; nadie la llama
+L 0x8815 pon_screen_2 SCREEN 2, con los puntos y los colores borrados
+L 0x8845 sin_nada_2 No hace nada
+L 0x8846 dir_vram_y_color DE, los puntos; y apunta donde van los colores
+L 0x8850 dir_vram DE, la direccion de los puntos en B y C
+L 0x886E linea_de_abajo HL, la linea siguiente de la pantalla
+L 0x887F prepara_la_maquina Memoria, pantalla e interrupciones
+L 0x8897 prepara_la_pantalla Borde, SCREEN 2 e interrupciones
+L 0x88A5 borra_de_a De DE a HL, a cero
+L 0x88C5 dieciseis_veces_nada Llama 16 veces a una rutina vacia
+L 0x88CE suma_32 A HL
+L 0x88D7 suelto_borra_bloque B por C a cero; nadie la llama
+L 0x88E8 borra_en_la_pantalla Rectangulo sin puntos y del color puesto
+L 0x8922 lee_vram A, de la direccion HL
+L 0x8929 suelto_pinta_nube Un dibujo encima del cuadro; nadie la llama
+L 0x892E pinta_nube Lee su ancho y su alto
+L 0x8932 pinta_nube_1 Linea a linea
+L 0x894C dibujo_a_la_pantalla El HL, en X = C, Y = B
+L 0x8999 pon_el_color_de_la_letra El de la ventana
+L 0x89A2 pon_los_colores El que dice el dibujo
+L 0xC000 grabador El que hizo la cinta: graba el juego en sus dos bloques
+L 0xC02C graba_el_primer_trozo 0x3F00 bytes, desde 0x8100
+L 0xC034 graba_el_segundo_trozo 0x9000 bytes, desde 0x4000
+L 0xC03A graba_uno_a_uno BC bytes de HL a la cinta
+L 0xC04C motor_en_marcha El del casete
+L 0xC051 para_el_motor El del casete
+L 0xC056 espera_un_rato B vueltas de 65.536
+L 0xC073 llama_a_ix jp (ix)
+L 0xC075 pon_la_ram En la pagina 0
+L 0xC088 pon_la_bios En la pagina 0
+L 0xC09B pon_ranura La ranura A en la pagina de HL
+L 0xC0A8 pon_ranura_doble Con ranuras dentro de ranuras
+L 0xC0BB calslt_larga La de la BIOS, copiada
+L 0xC0D2 mascaras_de_ranura B, C, D y E, para cambiar una pagina
+L 0xC13B pon_la_subranura La de esa pagina
+L 0xC16F calslt_doble En la pagina 3
+L 0xC061 suelto_apaga_la_pantalla El final de una rutina que escribe en el VDP
+L 0xC068 calslt Llama a la rutina IX de la BIOS con ella en la pagina 0
+D 0x010A 0x0200 hueco_1 Sin usar
+D 0x0200 0x0300 del_reves Cada byte con sus bits al reves: para pintar mirando al otro lado
+D 0x030D 0x034F restos_1 Restos de otro programa: 22 veces la misma direccion de tres bytes
+D 0x0A06 0x0A08 puesto_salta Dos ordenes: otra columna
+D 0x0A08 0x0A09 puesto_numero El del puesto que se escribe
+D 0x0A09 0x0A0B puesto_salta_otra Otra columna, y fin
+D 0x0A83 0x0A8F casilla_del_nombre Su ventana, donde se escribe, su sitio, siete letras, las que valen y el tiempo
+D 0x0A8F 0x0A9B casilla_de_la_clave Lo mismo, para las cuatro letras griegas
+D 0x0A9B 0x0AA0 clave_puesta Las cuatro que se ponen, y el fin
+D 0x0AA0 0x0AA4 clave_buena Las cuatro que hacen falta
+D 0x0B31 0x0B38 letras_griegas Donde estan, lo que ocupa cada una, su tamanio y su cursor
+D 0x0B38 0x0B3F letras_pequenias Donde estan, lo que ocupa cada una, su tamanio y su cursor
+D 0x0B3F 0x0B48 color_de_cada_hoyo Uno por hoyo
+D 0x0B48 0x0D48 teclas_de_la_demostracion De dos en dos: cuantas vueltas, y que teclas
+D 0x1161 0x1162 suelto_1161 Un ret al que no se llega
+D 0x1615 0x1655 rumbos Los 32: velocidad en X y en Y
+D 0x1655 0x16C3 choque_de_cada_caracter Que cuartos paran, desde el caracter 0x39; 0x80, telarania
+D 0x186F 0x1871 suma_de_la_linea Lo que se le suma a la linea de la clave
+D 0x1871 0x188B letras_de_la_clave Las 26 de las que sale la respuesta
+D 0x188B 0x1892 cuentas_de_la_clave Pagina, linea y columna, mientras se calcula
+D 0x19F3 0x19FA cuentas_de_la_grabacion Que se hace, por donde va, hasta donde y lo que queda
+D 0x1CC1 0x1CC2 letra_en_color Si se pinta con el color de la ventana
+D 0x1CC2 0x1CC9 marco_de_arriba Esquina, raya y esquina
+D 0x1CC9 0x1CCF marco_de_los_lados Raya, el fondo sin tocar, y raya
+D 0x1CCF 0x1CD6 marco_de_abajo Esquina, raya y esquina
+D 0x1E95 0x1E96 color_que_borra El del rectangulo
+D 0x1E96 0x1E98 suelto_1E96 El principio de una instruccion a la que no se llega
+D 0x1EF3 0x1EF9 cifras_que_se_suman Seis
+D 0x1F99 0x1FA0 letras_de_ahora Las griegas o las pequenias
+D 0x1FA0 0x1FA4 letra_preparada Su ancho, su alto y donde esta su color
+D 0x1FA4 0x1FE4 puntos_de_la_letra Los de la letra que se va a pintar
+D 0x1FE4 0x1FE5 color_de_la_letra El de la ventana
+D 0x2021 0x2022 suelto_2021 Un ret al que no se llega
+D 0x202D 0x2054 ventana Marcas, margenes, sitio, a quien sigue, sus topes, y donde estan el mapa y las losetas
+D 0x2054 0x205C ventana_en_la_pantalla X, Y, ancho y alto
+D 0x205C 0x205E control_de_ahora El que se pinta
+D 0x205E 0x2061 sigue_por_aqui Donde continua el programa; y un byte que sobra
+D 0x2461 0x2471 rutinas_de_pintar Por el lado al que mira y donde empieza
+D 0x2585 0x25C5 rutinas_de_las_lineas Una por linea del caracter: dieciseis de dos bytes y dieciseis de uno
+D 0x288D 0x288F suelto_288D Lo que cambia la rutina a la que nadie llama
+D 0x288F 0x29EF filas_del_cuadro Donde empieza cada una de las 176
+D 0x2A57 0x2A5B suelto_2A57 Un ret al que no se llega, y tres bytes sin usar
+D 0x2A5B 0x2A5F medidas_del_cuadro Caracteres por fila, media columna y color
+D 0x2A5F 0x2C9B colores_del_cuadro Uno por caracter: 26 por 22
+D 0x2D43 0x4223 caracteres 167 dibujos de 16 por 16 puntos
+D 0x4223 0x4473 losetas 148, de cuatro caracteres
+D 0x4473 0x4475 hoyo_de_ahora Su cabecera
+D 0x4475 0x4487 hoyos La cabecera de cada uno
+D 0x4487 0x44A9 hoyo_1 Mapa, entrada, cuatro esquinas, tiempo, alto y telaranias
+D 0x44A9 0x44D3 hoyo_3 Mapa, entrada, cuatro esquinas, tiempo, alto y telaranias
+D 0x44D3 0x44F5 hoyo_5 Mapa, entrada, cuatro esquinas, tiempo, alto y telaranias
+D 0x44F5 0x451F hoyo_8 Mapa, entrada, cuatro esquinas, tiempo, alto y telaranias
+D 0x451F 0x4549 hoyo_2 Mapa, entrada, cuatro esquinas, tiempo, alto y telaranias
+D 0x4549 0x4583 hoyo_4 Mapa, entrada, cuatro esquinas, tiempo, alto y telaranias
+D 0x4583 0x45C5 hoyo_6 Mapa, entrada, cuatro esquinas, tiempo, alto y telaranias
+D 0x45C5 0x45FF hoyo_7 Mapa, entrada, cuatro esquinas, tiempo, alto y telaranias
+D 0x45FF 0x4631 hoyo_9 Mapa, entrada, cuatro esquinas, tiempo, alto y telaranias
+D 0x4631 0x4731 mapa_1 16 losetas por fila, 16 filas
+D 0x4731 0x4871 mapa_3 16 losetas por fila, 20 filas
+D 0x4871 0x49B1 mapa_5 16 losetas por fila, 20 filas
+D 0x49B1 0x4AD1 mapa_8 16 losetas por fila, 18 filas
+D 0x4AD1 0x4CD1 mapa_2 16 losetas por fila, 32 filas
+D 0x4CD1 0x4FD1 mapa_4 16 losetas por fila, 48 filas
+D 0x4FD1 0x53D1 mapa_6 16 losetas por fila, 64 filas
+D 0x53D1 0x55D1 mapa_7 16 losetas por fila, 32 filas
+D 0x55D1 0x57D1 mapa_9 16 losetas por fila, 32 filas
+D 0x57D1 0x57E2 teclas_de_jugar Cuantas, y de cada una su numero y su bit
+D 0x57E2 0x57F0 nombres_de_las_teclas Siete textos
+D 0x57F0 0x57FF teclas_de_los_menus_datos Cuantas, y de cada una su numero y su bit
+D 0x57FF 0x580F control_fuerza La barra del salto
+D 0x580F 0x5817 control_escudo El de la P, arriba
+D 0x5817 0x5827 control_pulgas Las que quedan
+D 0x5827 0x5837 control_moscas Las cogidas
+D 0x5837 0x5842 control_hoyo El numero del hoyo
+D 0x5842 0x584D control_puntos Los puntos
+D 0x584D 0x5858 control_tiempo El tiempo
+D 0x5858 0x5863 control_jugador Quien juega
+D 0x5863 0x5875 textos Los nueve carteles
+D 0x5875 0x587E texto_del_hoyo HOYO y su numero
+D 0x587E 0x5885 texto_de_los_puntos Seis cifras
+D 0x5885 0x588B texto_del_tiempo Minutos, dos puntos y segundos
+D 0x588B 0x589D marcador Los ocho controles que cuelgan de el
+D 0x589D 0x58BF control_del_menu Seis opciones: sitio y texto
+D 0x58BF 0x58D2 texto_ranking RANKING, la primera linea de la clasificacion
+D 0x58D2 0x58E4 puesto_1 Siete letras, cinco puntos y seis cifras
+D 0x58E4 0x58F6 puesto_2 Siete letras, cinco puntos y seis cifras
+D 0x58F6 0x5908 puesto_3 Siete letras, cinco puntos y seis cifras
+D 0x5908 0x591A puesto_4 Siete letras, cinco puntos y seis cifras
+D 0x591A 0x592C puesto_5 Siete letras, cinco puntos y seis cifras
+D 0x592C 0x593E puesto_6 Siete letras, cinco puntos y seis cifras
+D 0x593E 0x5950 puesto_7 Siete letras, cinco puntos y seis cifras
+D 0x5950 0x5962 puesto_8 Siete letras, cinco puntos y seis cifras
+D 0x5962 0x596D ventana_clasificacion La de la clasificacion y la de la clave
+D 0x596D 0x5978 ventana_portada La de los nombres y la del menu
+D 0x5978 0x5981 ventana_marcador La linea de abajo
+D 0x5981 0x598A ventana_numero_del_hoyo La de la derecha
+D 0x598A 0x5995 ventana_carteles La de los carteles cortos
+D 0x5995 0x59A7 texto_opciones OPCIONES
+D 0x59A7 0x59AD opcion_jugar JUGAR
+D 0x59AD 0x59B7 opcion_teclado Su marca, y TECLADO
+D 0x59B7 0x59C3 opcion_palanca Su marca, y JOY STICK
+D 0x59C3 0x59CF opcion_un_jugador Su marca, y 1 JUGADOR
+D 0x59CF 0x59DD opcion_dos_jugadores Su marca, y 2 JUGADORES
+D 0x59DD 0x59EE opcion_teclas REDEFINIR TECLAS
+D 0x59EE 0x5A92 texto_nombres Los autores
+D 0x5A92 0x5ABC texto_bonificacion BONIFICACION, MOSCAS X TIEMPO
+D 0x5ABC 0x5AF9 texto_preparado PREPARADO, el jugador, el hoyo y el tiempo
+D 0x5AF9 0x5B19 texto_fin FIN DEL JUEGO
+D 0x5B19 0x5B30 texto_pulse PULSE TECLA, y su nombre
+D 0x5B30 0x5B3A nombre_izquierda IZQUIERDA
+D 0x5B3A 0x5B42 nombre_derecha DERECHA
+D 0x5B42 0x5B49 nombre_arriba ARRIBA
+D 0x5B49 0x5B4F nombre_abajo ABAJO
+D 0x5B4F 0x5B55 nombre_fuego FUEGO
+D 0x5B55 0x5B5D nombre_control CONTROL: mirar alrededor
+D 0x5B5D 0x5B62 nombre_stop STOP: la pausa
+D 0x5B62 0x5B67 palabra_hoyo HOYO
+D 0x5B67 0x5B71 palabra_jugador JUGADOR y su numero
+D 0x5B71 0x5BB6 texto_clave CONTRASENIA, PROTEC, LINEA y COLUMNA
+D 0x5BB6 0x5BCC texto_incorrecta CONTRASENIA INCORRECTA
+D 0x5BCC 0x5BD7 palabra_contrasenia CONTRASENIA
+D 0x5BD7 0x5C07 tipos Pulga, mosca, pterodactilo, disparo, arania y letra: su rutina y sus posturas
+D 0x5C07 0x5C39 posturas_pulga 25
+D 0x5C39 0x5C3E anima_resbala_1 Hacia la derecha
+D 0x5C3E 0x5C43 anima_resbala_2 Hacia la izquierda
+D 0x5C43 0x5C48 anima_salto_izquierda Salta a la izquierda
+D 0x5C48 0x5C4D anima_salto_derecha Salta a la derecha
+D 0x5C4D 0x5C52 anima_salto_arriba Salta recta
+D 0x5C52 0x5C66 posturas_pterodactilo Diez: cinco, a los dos lados
+D 0x5C66 0x5C6B anima_vuela_1 Hacia un lado
+D 0x5C6B 0x5C70 anima_vuela_2 Hacia el otro
+D 0x5C70 0x5C7C anima_se_la_come Y vuelve a volar
+D 0x5C7C 0x5C88 suelto_anima Lo mismo, hacia el otro lado; nadie la usa
+D 0x5C88 0x5C8C posturas_mosca Dos
+D 0x5C8C 0x5C92 posturas_disparo Tres
+D 0x5C92 0x5CA4 posturas_letras El escudo y las ocho letras de POOGABOO
+D 0x5CA4 0x5CAC posturas_arania Dos, a los dos lados
+D 0x5CAC 0x5D08 pulga_1 Quieta
+D 0x5D08 0x5D64 pulga_2 Coge fuerza de lado, y llega
+D 0x5D64 0x5DE4 pulga_3 Otra de lado, que ninguna animacion usa
+D 0x5DE4 0x5E40 pulga_4 Coge fuerza hacia arriba
+D 0x5E40 0x5EB0 pulga_5 Cae
+D 0x5EB0 0x5F0C pulga_6 Rueda, de lado
+D 0x5F0C 0x5F68 pulga_7 Rueda, boca abajo
+D 0x5F68 0x5FE8 pulga_8 Salta de lado
+D 0x5FE8 0x6056 pulga_9 Otra de lado, que ninguna animacion usa
+D 0x6056 0x60C6 pulga_10 Salta recta
+D 0x60C6 0x6134 pulga_11 Se posa
+D 0x6134 0x61A4 pulga_12 Patalea en la telarania
+D 0x61A4 0x61B5 mosca_1 Alas arriba
+D 0x61B5 0x61C6 mosca_2 Alas abajo
+D 0x61C6 0x61E3 disparo_1 La bola
+D 0x61E3 0x6200 disparo_2 Se deshace
+D 0x6200 0x621D disparo_3 Ya casi nada
+D 0x621D 0x6232 trozo_de_fuerza De la barra; y su color
+D 0x6232 0x62C0 arania_1 
+D 0x62C0 0x6355 arania_2 
+D 0x6355 0x640B pterodactilo_1 Alas arriba
+D 0x640B 0x64D3 pterodactilo_2 Planea
+D 0x64D3 0x65BF pterodactilo_3 Alas abajo
+D 0x65BF 0x66AB pterodactilo_4 De frente
+D 0x66AB 0x6773 pterodactilo_5 De frente
+D 0x6773 0x683B suelto_pterodactilo Otro de frente, que nadie pinta
+D 0x683B 0x6B5B letras 50 de 8 por 8, de 16 bytes: tapa y tinta
+D 0x6B5B 0x6E1B griegas Once de 16 por 16: de alfa a fi, y el cursor
+D 0x6E1B 0x6E9D fondo_de_ventanas 32 por 32 puntos
+D 0x6E9D 0x700A escudo La P
+D 0x700A 0x7066 letra_p 
+D 0x7066 0x70C2 letra_g 
+D 0x70C2 0x7130 letra_a 
+D 0x7130 0x718C letra_b 
+D 0x718C 0x71E8 letra_o 
+D 0x71E8 0x72AD logotipo_de_opera El de la portada, y su color
+D 0x72AD 0x82AD hueco_2 Sin usar
+D 0x85DB 0x85DC canales_que_suenan El registro 7 del chip
+D 0x8623 0x8624 como_va 0 se juega, 1 se acaba, 2 hoyo hecho, 3 pulga perdida
+D 0x8624 0x8626 reloj_de_esperas Segundos
+D 0x8650 0x8652 teclas_que_valen Las de jugar o las de los menus
+D 0x86E3 0x86EC filas_que_se_leen Nueve
+D 0x86EC 0x86F6 teclado_leido Una fila por byte
+D 0x86F6 0x86FE bit_de_cada_columna Uno por columna
+D 0x8741 0x8749 direccion_de_la_palanca Que teclas son, de 1 a 8
+D 0x879C 0x87B7 suelto_879C 27 numeros que nadie lee
+D 0x87B7 0x87BC gancho_guardado Lo que habia en 0xFD9F
+D 0x87BC 0x87C1 hueco_3 Sin usar
+D 0x8844 0x8845 suelto_8844 Un ret al que no se llega
+D 0x887A 0x887D media_columna Lo que sobra al colocar
+D 0x887D 0x887F sitio_de_los_colores En la VRAM
+D 0x88B3 0x88C5 suelto_88B3 Una direccion y 16 numeros que nadie lee
+D 0x88D5 0x88D7 suelto_88D5 Dos bytes de otra rutina
+D 0x89A1 0x89A2 color_de_las_letras Azul claro sobre negro
+D 0x8A89 0x8B89 hueco_4 Sin usar
+D 0x8B89 0x8B9D lista_de_efectos Diez partituras
+D 0x8B9D 0x8BAB sonido_dispara Dispara
+D 0x8BAB 0x8BBA sonido_acierto Da al pterodactilo
+D 0x8BBA 0x8BC1 sonido_hueco El que no suena nunca
+D 0x8BC1 0x8BD4 sonido_la_cogen Se la llevan, o cae en la telarania
+D 0x8BD4 0x8BE7 sonido_otra_pulga Mil puntos
+D 0x8BE7 0x8BF2 sonido_se_posa Llega al suelo
+D 0x8BF2 0x8C01 sonido_rebota Resbala
+D 0x8C01 0x8C0C sonido_salta Salta
+D 0x8C0C 0x8C1B sonido_mosca Una mosca cogida
+D 0x8C1B 0x8C25 sonido_bonificacion Cuenta los puntos
+D 0x8C25 0x8C2B musica_del_menu Sus tres voces
+D 0x8C2B 0x8D20 musica_voz_1 La melodia
+D 0x8D20 0x8DF2 musica_voz_2 El bajo
+D 0x8DF2 0x8E0B musica_voz_3 El ritmo
+D 0x8E0B 0x8E32 curvas Las de volumen y de tono
+D 0x8E32 0xC000 hueco_5 Las variables, las fichas y el cuadro: aqui, sin usar todavia
+D 0xC1AE 0xD000 restos_2 Un trozo de MSX-DOS: COMMAND.COM 1.11, de quien hizo la cinta
+C 0x034f vacia: aqui iria algo mas
+C 0x091f dos bytes por hoyo
+C 0x0a6a el puesto por 8: ya da su linea
+C 0x0a6b por 4
+C 0x0a6c por 8, los puntos de una linea
+C 0x0da6 si la de delante queda a la izquierda, acelera al reves
+C 0x0dd0 si la de delante queda por encima, acelera al reves
+C 0x1c25 si no ha pasado de la primera opcion
+C 0x1e0f antes de la primera letra no hay nada
+C 0x1e35 si todavia vale como letra
+C 0x20ae la pulga esta a la izquierda de la ventana
+C 0x20f4 no puede ir mas a la izquierda
+C 0x2113 la pulga esta por encima de la ventana
+C 0x215b no puede ir mas arriba
+C 0x22dd empieza dentro de la ventana, o a su derecha
+C 0x2328 empieza dentro de la ventana, o debajo
+C 0x23fa un ret delante: los colores de las fichas se quedaron sin pintar
+C 0x24c1 la otra mitad de la columna
+C 0x2529 la otra mitad de la columna
+C 0x2562 la otra mitad de la columna
+C 0x26c6 dos bytes por direccion
+C 0x26f9 dos bytes por direccion
+C 0x2719 dos bytes por direccion
+C 0x85bc cada canal tiene dos registros de tono
+C 0x860c quedaba tiempo: se guarda
+C 0x879b no hay nada que hacer en el MSX
+C 0x8845 no hay nada que hacer en el MSX
+C 0x8a55 la otra mitad de la columna
+C 0xc0c6 la ranura esta partida en cuatro
+C 0xc0df hasta la pagina pedida
+C 0xc134 si las interrupciones estaban quitadas, siguen asi
+C 0xc156 hasta la subranura pedida
+C 0x10c3 el de resbalar
+C 0x1162 el de saltar
+C 0x11ea el de posarse
+C 0x1009 el de que se la llevan
+C 0x0f43 el de acertar
